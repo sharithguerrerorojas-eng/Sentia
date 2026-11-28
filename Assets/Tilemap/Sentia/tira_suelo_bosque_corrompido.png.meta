@@ -1,0 +1,1289 @@
+fileFormatVersion: 2
+guid: 579fef62763c0d74792e7aba7ce0b155
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1432221446186865361
+    second: tira_suelo_bosque_corrompido_0
+  - first:
+      213: 2796275884894682536
+    second: tira_suelo_bosque_corrompido_1
+  - first:
+      213: -8597147770587341445
+    second: tira_suelo_bosque_corrompido_2
+  - first:
+      213: -4597360787010238546
+    second: tira_suelo_bosque_corrompido_3
+  - first:
+      213: 8695753230663562753
+    second: tira_suelo_bosque_corrompido_4
+  - first:
+      213: 1374037558846856767
+    second: tira_suelo_bosque_corrompido_5
+  - first:
+      213: -896886068118274388
+    second: tira_suelo_bosque_corrompido_6
+  - first:
+      213: -8988871906938437960
+    second: tira_suelo_bosque_corrompido_7
+  - first:
+      213: -5456867726672557168
+    second: tira_suelo_bosque_corrompido_8
+  - first:
+      213: 4549218990475894176
+    second: tira_suelo_bosque_corrompido_9
+  - first:
+      213: 2531270300866682897
+    second: tira_suelo_bosque_corrompido_10
+  - first:
+      213: -112941251084330911
+    second: tira_suelo_bosque_corrompido_11
+  - first:
+      213: 2664641569669964227
+    second: tira_suelo_bosque_corrompido_12
+  - first:
+      213: -5840470407237498949
+    second: tira_suelo_bosque_corrompido_13
+  - first:
+      213: 867822967443252440
+    second: tira_suelo_bosque_corrompido_14
+  - first:
+      213: -8490607731077649736
+    second: tira_suelo_bosque_corrompido_15
+  - first:
+      213: 8438961363725535643
+    second: tira_suelo_bosque_corrompido_16
+  - first:
+      213: 5454678607243618892
+    second: tira_suelo_bosque_corrompido_17
+  - first:
+      213: -3855798581595149457
+    second: tira_suelo_bosque_corrompido_18
+  - first:
+      213: -6062474081100713715
+    second: tira_suelo_bosque_corrompido_19
+  - first:
+      213: 3227618737545928214
+    second: tira_suelo_bosque_corrompido_20
+  - first:
+      213: 4445959864843042964
+    second: tira_suelo_bosque_corrompido_21
+  - first:
+      213: 2495565782484674366
+    second: tira_suelo_bosque_corrompido_22
+  - first:
+      213: -7265808115533581944
+    second: tira_suelo_bosque_corrompido_23
+  - first:
+      213: -8267696262904544576
+    second: tira_suelo_bosque_corrompido_24
+  - first:
+      213: 7512164479321109028
+    second: tira_suelo_bosque_corrompido_25
+  - first:
+      213: -7502184253035472825
+    second: tira_suelo_bosque_corrompido_26
+  - first:
+      213: -5478404248982603210
+    second: tira_suelo_bosque_corrompido_27
+  - first:
+      213: 3037156321600339922
+    second: tira_suelo_bosque_corrompido_28
+  - first:
+      213: -6436138681732947957
+    second: tira_suelo_bosque_corrompido_29
+  - first:
+      213: -8057056885488835278
+    second: tira_suelo_bosque_corrompido_30
+  - first:
+      213: 8323068406979582076
+    second: tira_suelo_bosque_corrompido_31
+  - first:
+      213: 637796584756183996
+    second: tira_suelo_bosque_corrompido_32
+  - first:
+      213: 1570789948244123897
+    second: tira_suelo_bosque_corrompido_33
+  - first:
+      213: -2646348977587507755
+    second: tira_suelo_bosque_corrompido_34
+  - first:
+      213: 7074288851707135031
+    second: tira_suelo_bosque_corrompido_35
+  - first:
+      213: 7728439719397111999
+    second: tira_suelo_bosque_corrompido_36
+  - first:
+      213: 8828428747105523633
+    second: tira_suelo_bosque_corrompido_37
+  - first:
+      213: 7288174330716952298
+    second: tira_suelo_bosque_corrompido_38
+  - first:
+      213: 6652963922174890960
+    second: tira_suelo_bosque_corrompido_39
+  - first:
+      213: -6865122905542159383
+    second: tira_suelo_bosque_corrompido_40
+  - first:
+      213: -2963236676163276937
+    second: tira_suelo_bosque_corrompido_41
+  - first:
+      213: 6440940925744729618
+    second: tira_suelo_bosque_corrompido_42
+  - first:
+      213: 7977877020047876024
+    second: tira_suelo_bosque_corrompido_43
+  - first:
+      213: -4357441420559603950
+    second: tira_suelo_bosque_corrompido_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1383
+        width: 486
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d21aab21d540e310800000000000000
+      internalID: 1432221446186865361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2560
+        height: 1413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad732d1a1e5ec620800000000000000
+      internalID: 2796275884894682536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_2
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 1095
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d999cf6abc0b880800000000000000
+      internalID: -8597147770587341445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_3
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 895
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7c1f9d8b4e230c0800000000000000
+      internalID: -4597360787010238546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_4
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 321
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1063820cd758da870800000000000000
+      internalID: 8695753230663562753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_5
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 325
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e9c1b31ef811310800000000000000
+      internalID: 1374037558846856767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_6
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 325
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae30d97fde9d83f0800000000000000
+      internalID: -896886068118274388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_7
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 320
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be327f20ac114380800000000000000
+      internalID: -8988871906938437960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_8
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 319
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b836dd6bf4544b0800000000000000
+      internalID: -5456867726672557168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_9
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 310
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0add6cca192122f30800000000000000
+      internalID: 4549218990475894176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_10
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 292
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110a7a96de0e02320800000000000000
+      internalID: 2531270300866682897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_11
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 307
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16851a0d780ce6ef0800000000000000
+      internalID: -112941251084330911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_12
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 302
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1eae5c365baf420800000000000000
+      internalID: 2664641569669964227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_13
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 301
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb78d67db1b72fea0800000000000000
+      internalID: -5840470407237498949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_14
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 304
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4616614602b0c00800000000000000
+      internalID: 867822967443252440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_15
+      rect:
+        serializedVersion: 2
+        x: 2238
+        y: 303
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba6ee5f04d4b2a80800000000000000
+      internalID: -8490607731077649736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_16
+      rect:
+        serializedVersion: 2
+        x: 2454
+        y: 303
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b994b1616a63d1570800000000000000
+      internalID: 8438961363725535643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_17
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 291
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4aadac0b49e2bb40800000000000000
+      internalID: 5454678607243618892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_18
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 291
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6be0927e937d7ac0800000000000000
+      internalID: -3855798581595149457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_19
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 279
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01baff81f3cddba0800000000000000
+      internalID: -6062474081100713715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_20
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 285
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ed1d1242ecacc20800000000000000
+      internalID: 3227618737545928214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_21
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 289
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4900d9df0f833bd30800000000000000
+      internalID: 4445959864843042964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_22
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 289
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e376e9a6bd702a220800000000000000
+      internalID: 2495565782484674366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_23
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 268
+        width: 49
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881787bc30aaa2b90800000000000000
+      internalID: -7265808115533581944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_24
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 285
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c200c29d0e334d80800000000000000
+      internalID: -8267696262904544576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_25
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 281
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422fd34fac1904860800000000000000
+      internalID: 7512164479321109028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_26
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 257
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7489a4e8b23e2e790800000000000000
+      internalID: -7502184253035472825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_27
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 268
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ab6638c5cc8f3b0800000000000000
+      internalID: -5478404248982603210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_28
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 271
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dff15c3595262a20800000000000000
+      internalID: 3037156321600339922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_29
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 249
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00282618fd3ea6a0800000000000000
+      internalID: -6436138681732947957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_30
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 273
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235a25563759f2090800000000000000
+      internalID: -8057056885488835278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_31
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 261
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c785b4f5e9a718370800000000000000
+      internalID: 8323068406979582076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_32
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 263
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb389595d98e9d800800000000000000
+      internalID: 637796584756183996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_33
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 263
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f068d1b2219cc510800000000000000
+      internalID: 1570789948244123897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_34
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 249
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddad2730a7464bd0800000000000000
+      internalID: -2646348977587507755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_35
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 254
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734828cba3cec2260800000000000000
+      internalID: 7074288851707135031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_36
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 250
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb83fae4afee04b60800000000000000
+      internalID: 7728439719397111999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_37
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 261
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b75214ab21e48a70800000000000000
+      internalID: 8828428747105523633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_38
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 225
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6118b70fbc42560800000000000000
+      internalID: 7288174330716952298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_39
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 220
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d359b43073145c50800000000000000
+      internalID: 6652963922174890960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_40
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 248
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e313c3271f2ab0a0800000000000000
+      internalID: -6865122905542159383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_41
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 207
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fe0e361f770e6d0800000000000000
+      internalID: -2963236676163276937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_42
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 233
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e4a4a75a1d26950800000000000000
+      internalID: 6440940925744729618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_43
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 221
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf94b191ec17be60800000000000000
+      internalID: 7977877020047876024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tira_suelo_bosque_corrompido_44
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 225
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217a8fd5d124783c0800000000000000
+      internalID: -4357441420559603950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tira_suelo_bosque_corrompido_0: 1432221446186865361
+      tira_suelo_bosque_corrompido_1: 2796275884894682536
+      tira_suelo_bosque_corrompido_10: 2531270300866682897
+      tira_suelo_bosque_corrompido_11: -112941251084330911
+      tira_suelo_bosque_corrompido_12: 2664641569669964227
+      tira_suelo_bosque_corrompido_13: -5840470407237498949
+      tira_suelo_bosque_corrompido_14: 867822967443252440
+      tira_suelo_bosque_corrompido_15: -8490607731077649736
+      tira_suelo_bosque_corrompido_16: 8438961363725535643
+      tira_suelo_bosque_corrompido_17: 5454678607243618892
+      tira_suelo_bosque_corrompido_18: -3855798581595149457
+      tira_suelo_bosque_corrompido_19: -6062474081100713715
+      tira_suelo_bosque_corrompido_2: -8597147770587341445
+      tira_suelo_bosque_corrompido_20: 3227618737545928214
+      tira_suelo_bosque_corrompido_21: 4445959864843042964
+      tira_suelo_bosque_corrompido_22: 2495565782484674366
+      tira_suelo_bosque_corrompido_23: -7265808115533581944
+      tira_suelo_bosque_corrompido_24: -8267696262904544576
+      tira_suelo_bosque_corrompido_25: 7512164479321109028
+      tira_suelo_bosque_corrompido_26: -7502184253035472825
+      tira_suelo_bosque_corrompido_27: -5478404248982603210
+      tira_suelo_bosque_corrompido_28: 3037156321600339922
+      tira_suelo_bosque_corrompido_29: -6436138681732947957
+      tira_suelo_bosque_corrompido_3: -4597360787010238546
+      tira_suelo_bosque_corrompido_30: -8057056885488835278
+      tira_suelo_bosque_corrompido_31: 8323068406979582076
+      tira_suelo_bosque_corrompido_32: 637796584756183996
+      tira_suelo_bosque_corrompido_33: 1570789948244123897
+      tira_suelo_bosque_corrompido_34: -2646348977587507755
+      tira_suelo_bosque_corrompido_35: 7074288851707135031
+      tira_suelo_bosque_corrompido_36: 7728439719397111999
+      tira_suelo_bosque_corrompido_37: 8828428747105523633
+      tira_suelo_bosque_corrompido_38: 7288174330716952298
+      tira_suelo_bosque_corrompido_39: 6652963922174890960
+      tira_suelo_bosque_corrompido_4: 8695753230663562753
+      tira_suelo_bosque_corrompido_40: -6865122905542159383
+      tira_suelo_bosque_corrompido_41: -2963236676163276937
+      tira_suelo_bosque_corrompido_42: 6440940925744729618
+      tira_suelo_bosque_corrompido_43: 7977877020047876024
+      tira_suelo_bosque_corrompido_44: -4357441420559603950
+      tira_suelo_bosque_corrompido_5: 1374037558846856767
+      tira_suelo_bosque_corrompido_6: -896886068118274388
+      tira_suelo_bosque_corrompido_7: -8988871906938437960
+      tira_suelo_bosque_corrompido_8: -5456867726672557168
+      tira_suelo_bosque_corrompido_9: 4549218990475894176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

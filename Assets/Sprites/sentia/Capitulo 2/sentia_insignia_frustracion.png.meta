@@ -1,0 +1,261 @@
+fileFormatVersion: 2
+guid: 92ff7f75c9af0cf4e8baa17324c058f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8763967624156826731
+    second: sentia_insignia_frustracion_0
+  - first:
+      213: -1678175916956260314
+    second: sentia_insignia_frustracion_1
+  - first:
+      213: 6533768254144357492
+    second: sentia_insignia_frustracion_2
+  - first:
+      213: -8834092012165880038
+    second: sentia_insignia_frustracion_3
+  - first:
+      213: 7018874580990892898
+    second: sentia_insignia_frustracion_4
+  - first:
+      213: -4695622602927432445
+    second: sentia_insignia_frustracion_5
+  - first:
+      213: 5591021363496762497
+    second: sentia_insignia_frustracion_6
+  - first:
+      213: -8033953261079601259
+    second: sentia_insignia_frustracion_7
+  - first:
+      213: 4221517510529427877
+    second: sentia_insignia_frustracion_8
+  - first:
+      213: -305986924511456363
+    second: sentia_insignia_frustracion_9
+  - first:
+      213: 6353161098939769665
+    second: sentia_insignia_frustracion_10
+  - first:
+      213: 4383365306789069237
+    second: sentia_insignia_frustracion_11
+  - first:
+      213: -6476935897654652174
+    second: sentia_insignia_frustracion_12
+  - first:
+      213: -1487754560819307871
+    second: sentia_insignia_frustracion_13
+  - first:
+      213: 1713583058993022328
+    second: sentia_insignia_frustracion_14
+  - first:
+      213: 8095751753503730060
+    second: sentia_insignia_frustracion_15
+  - first:
+      213: 3900972652773168195
+    second: sentia_insignia_frustracion_16
+  - first:
+      213: -277278294471071014
+    second: sentia_insignia_frustracion_17
+  - first:
+      213: -3551460301567284513
+    second: sentia_insignia_frustracion_18
+  - first:
+      213: 4294138199286265683
+    second: sentia_insignia_frustracion_19
+  - first:
+      213: 6344174451696642570
+    second: sentia_insignia_frustracion_20
+  - first:
+      213: -5443619391605267118
+    second: sentia_insignia_frustracion_21
+  - first:
+      213: -7036244539376651848
+    second: sentia_insignia_frustracion_22
+  - first:
+      213: -123243547826672072
+    second: sentia_insignia_frustracion_23
+  - first:
+      213: 2829801369700129655
+    second: sentia_insignia_frustracion_24
+  - first:
+      213: -7354729329957388228
+    second: sentia_insignia_frustracion_25
+  - first:
+      213: 8760406402978510044
+    second: sentia_insignia_frustracion_26
+  - first:
+      213: 6499825299082503423
+    second: sentia_insignia_frustracion_27
+  - first:
+      213: -3628725194877637464
+    second: sentia_insignia_frustracion_28
+  - first:
+      213: 911087432974832224
+    second: sentia_insignia_frustracion_29
+  - first:
+      213: 5986109850377673936
+    second: sentia_insignia_frustracion_30
+  - first:
+      213: 4492475016083161241
+    second: sentia_insignia_frustracion_31
+  - first:
+      213: -4638639803378838614
+    second: sentia_insignia_frustracion_32
+  - first:
+      213: -6575157057092346723
+    second: sentia_insignia_frustracion_33
+  - first:
+      213: 7107728949793195608
+    second: sentia_insignia_frustracion_34
+  - first:
+      213: -782952844109073207
+    second: sentia_insignia_frustracion_35
+  - first:
+      213: -6562396925508315582
+    second: sentia_insignia_frustracion_36
+  - first:
+      213: 6248664022207418707
+    second: sentia_insignia_frustracion_37
+  - first:
+      213: 5850026474529478252
+    second: sentia_insignia_frustracion_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sentia_insignia_frustracion_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593bb1b11e1206680800000000000000
+      internalID: -8763967624156826731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c584e7038e1c32b4f8d7300ee5748067
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      sentia_insignia_frustracion_0: -8763967624156826731
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

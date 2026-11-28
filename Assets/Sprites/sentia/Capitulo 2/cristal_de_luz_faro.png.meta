@@ -1,0 +1,303 @@
+fileFormatVersion: 2
+guid: b5fad1c566fa44f47a038dd98a81a3e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3478949413505518242
+    second: cristal_de_luz_faro_0
+  - first:
+      213: 8643705784076486539
+    second: cristal_de_luz_faro_1
+  - first:
+      213: -9031803294075749638
+    second: cristal_de_luz_faro_2
+  - first:
+      213: -970263732733000760
+    second: cristal_de_luz_faro_3
+  - first:
+      213: 6072761161804262685
+    second: cristal_de_luz_faro_4
+  - first:
+      213: 1396552801721304361
+    second: cristal_de_luz_faro_5
+  - first:
+      213: -9026376613637555847
+    second: cristal_de_luz_faro_6
+  - first:
+      213: 4164264013693205945
+    second: cristal_de_luz_faro_7
+  - first:
+      213: 8033760494044521666
+    second: cristal_de_luz_faro_8
+  - first:
+      213: 1288030917274760074
+    second: cristal_de_luz_faro_9
+  - first:
+      213: 8171131110515266778
+    second: cristal_de_luz_faro_10
+  - first:
+      213: 8793999212419185692
+    second: cristal_de_luz_faro_11
+  - first:
+      213: 8729230458216199263
+    second: cristal_de_luz_faro_12
+  - first:
+      213: -7176254699909088974
+    second: cristal_de_luz_faro_13
+  - first:
+      213: 3458699419432543243
+    second: cristal_de_luz_faro_14
+  - first:
+      213: -5609837053299032574
+    second: cristal_de_luz_faro_15
+  - first:
+      213: 358279885128048046
+    second: cristal_de_luz_faro_16
+  - first:
+      213: -3156871405673136064
+    second: cristal_de_luz_faro_17
+  - first:
+      213: 4192512742661081196
+    second: cristal_de_luz_faro_18
+  - first:
+      213: 8015307771503583064
+    second: cristal_de_luz_faro_19
+  - first:
+      213: 664154776218400661
+    second: cristal_de_luz_faro_20
+  - first:
+      213: 228935368011326938
+    second: cristal_de_luz_faro_21
+  - first:
+      213: 7013504466775854377
+    second: cristal_de_luz_faro_22
+  - first:
+      213: -3734302883818703910
+    second: cristal_de_luz_faro_23
+  - first:
+      213: 1387165992891046456
+    second: cristal_de_luz_faro_24
+  - first:
+      213: 310081985975312105
+    second: cristal_de_luz_faro_25
+  - first:
+      213: -6035018225383426998
+    second: cristal_de_luz_faro_26
+  - first:
+      213: 3602603623125115143
+    second: cristal_de_luz_faro_27
+  - first:
+      213: -1114069046325351304
+    second: cristal_de_luz_faro_28
+  - first:
+      213: -2665485638339001767
+    second: cristal_de_luz_faro_29
+  - first:
+      213: -6746718162931250697
+    second: cristal_de_luz_faro_30
+  - first:
+      213: 6777383525516340642
+    second: cristal_de_luz_faro_31
+  - first:
+      213: -3119544050254255177
+    second: cristal_de_luz_faro_32
+  - first:
+      213: 2375527340030607586
+    second: cristal_de_luz_faro_33
+  - first:
+      213: -6614678021475217739
+    second: cristal_de_luz_faro_34
+  - first:
+      213: 9072161242595986208
+    second: cristal_de_luz_faro_35
+  - first:
+      213: 7411732459623520867
+    second: cristal_de_luz_faro_36
+  - first:
+      213: -5917627017596369341
+    second: cristal_de_luz_faro_37
+  - first:
+      213: -6475281158504185258
+    second: cristal_de_luz_faro_38
+  - first:
+      213: -3422498755250700067
+    second: cristal_de_luz_faro_39
+  - first:
+      213: -2598409552737387838
+    second: cristal_de_luz_faro_40
+  - first:
+      213: -6507399108185990999
+    second: cristal_de_luz_faro_41
+  - first:
+      213: 1873122448793382407
+    second: cristal_de_luz_faro_42
+  - first:
+      213: -2642826278085427466
+    second: cristal_de_luz_faro_43
+  - first:
+      213: 1603570906363893131
+    second: cristal_de_luz_faro_44
+  - first:
+      213: -8545671847866048086
+    second: cristal_de_luz_faro_45
+  - first:
+      213: -1321399317021868195
+    second: cristal_de_luz_faro_46
+  - first:
+      213: -5562342726931300538
+    second: cristal_de_luz_faro_47
+  - first:
+      213: -163955184772221143
+    second: cristal_de_luz_faro_48
+  - first:
+      213: -8714773811058882081
+    second: cristal_de_luz_faro_49
+  - first:
+      213: -3931474353832390572
+    second: cristal_de_luz_faro_50
+  - first:
+      213: -1749109138499567938
+    second: cristal_de_luz_faro_51
+  - first:
+      213: -5530639171999144704
+    second: cristal_de_luz_faro_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cristal_de_luz_faro_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 2304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e553370d0f948bfc0800000000000000
+      internalID: -3478949413505518242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8129db7ec6886074d8d7969e21b0f6b9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1536.0,"y":2304.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cristal_de_luz_faro_0: -3478949413505518242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

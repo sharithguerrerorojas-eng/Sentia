@@ -1,0 +1,237 @@
+fileFormatVersion: 2
+guid: 53bdc96d58bc92f4bbaa1d678f143fff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8622917680016109374
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_0
+  - first:
+      213: -3623802624173294507
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_1
+  - first:
+      213: 5820642841646454650
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_2
+  - first:
+      213: -3406383068665324107
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_3
+  - first:
+      213: -5192687268860701908
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_4
+  - first:
+      213: 5459155598757868794
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_5
+  - first:
+      213: 8157785548531206955
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_6
+  - first:
+      213: 1550934369577548398
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_7
+  - first:
+      213: -283978601479039288
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_8
+  - first:
+      213: 2424003885584604206
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_9
+  - first:
+      213: 4166383103230728130
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_10
+  - first:
+      213: -7122786982902529537
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_11
+  - first:
+      213: -547043487101314359
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_12
+  - first:
+      213: -7238883506776422735
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_13
+  - first:
+      213: 5881486636264778922
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_14
+  - first:
+      213: 1077668182420326389
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_15
+  - first:
+      213: -8889448759758264475
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_16
+  - first:
+      213: 9126357281172519927
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_17
+  - first:
+      213: -6793709466514783155
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_18
+  - first:
+      213: 8735727067586640884
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_19
+  - first:
+      213: -4006276479136093239
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_20
+  - first:
+      213: -6587581911607522267
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_21
+  - first:
+      213: -3964862890369244045
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_22
+  - first:
+      213: 5352017727289750326
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_23
+  - first:
+      213: 6004978262197338143
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_24
+  - first:
+      213: -8873501019270759458
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_25
+  - first:
+      213: 3933495882122462996
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_26
+  - first:
+      213: -7059366605706743667
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_27
+  - first:
+      213: -213741082883484263
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_28
+  - first:
+      213: 3128211906114591844
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_29
+  - first:
+      213: -5784412837252227728
+    second: sombra_frustracion_mirada_izquierda_pose_nueva_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sombra_frustracion_mirada_izquierda_pose_nueva_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 2304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fabcc91f1caa770800000000000000
+      internalID: 8622917680016109374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 10a9f565e278e3d4791252297702af41
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1536.0,"y":2304.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      sombra_frustracion_mirada_izquierda_pose_nueva_0: 8622917680016109374
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

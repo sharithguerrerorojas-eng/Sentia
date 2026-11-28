@@ -1,0 +1,389 @@
+fileFormatVersion: 2
+guid: 9eb57dfcea3243f49b977d7e3bdd9eb2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7065650199963320751
+    second: nova_jump_side_sprites_row_0
+  - first:
+      213: -6722494464683585349
+    second: nova_jump_side_sprites_row_1
+  - first:
+      213: 6642068139959930208
+    second: nova_jump_side_sprites_row_2
+  - first:
+      213: 4913513650261321696
+    second: nova_jump_side_sprites_row_3
+  - first:
+      213: -1388547338290838110
+    second: nova_jump_side_sprites_row_4
+  - first:
+      213: 7025414688014438559
+    second: nova_jump_side_sprites_row_5
+  - first:
+      213: 4552288021897830229
+    second: nova_jump_side_sprites_row_6
+  - first:
+      213: -6312912972044352835
+    second: nova_jump_side_sprites_row_7
+  - first:
+      213: 6059282437684688954
+    second: nova_jump_side_sprites_row_8
+  - first:
+      213: -1313779178967636347
+    second: nova_jump_side_sprites_row_9
+  - first:
+      213: -6668747425202871015
+    second: nova_jump_side_sprites_row_10
+  - first:
+      213: 4381362069545731713
+    second: nova_jump_side_sprites_row_11
+  - first:
+      213: 2478962727456399008
+    second: nova_jump_side_sprites_row_12
+  - first:
+      213: 8587933871622516410
+    second: nova_jump_side_sprites_row_13
+  - first:
+      213: 5049258324181182559
+    second: nova_jump_side_sprites_row_14
+  - first:
+      213: 2398214750042554289
+    second: nova_jump_side_sprites_row_15
+  - first:
+      213: -1776091565816710713
+    second: nova_jump_side_sprites_row_16
+  - first:
+      213: 7591655783667969369
+    second: nova_jump_side_sprites_row_17
+  - first:
+      213: -7430022467517981135
+    second: nova_jump_side_sprites_row_18
+  - first:
+      213: -5104138691476049591
+    second: nova_jump_side_sprites_row_19
+  - first:
+      213: 3668259448984354085
+    second: nova_jump_side_sprites_row_20
+  - first:
+      213: -7002201193645293455
+    second: nova_jump_side_sprites_row_21
+  - first:
+      213: 5543086341379029570
+    second: nova_jump_side_sprites_row_22
+  - first:
+      213: -7112936490770728735
+    second: nova_jump_side_sprites_row_23
+  - first:
+      213: 382653483235699605
+    second: nova_jump_side_sprites_row_24
+  - first:
+      213: -1662548799363227521
+    second: nova_jump_side_sprites_row_25
+  - first:
+      213: -5313143162050809984
+    second: nova_jump_side_sprites_row_26
+  - first:
+      213: -1173424467333220421
+    second: nova_jump_side_sprites_row_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Salto_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 336
+        height: 534
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d969b91de40f3ee4bb1c3969a3f3cb7b
+      internalID: -271047670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 231
+        width: 336
+        height: 534
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8606ca7957e5d5742a78e7155d7b6aee
+      internalID: -1885065558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_2
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 269
+        width: 336
+        height: 534
+      alignment: 9
+      pivot: {x: 0.49999982, y: 0.4702184}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12305a5535dc164d97964e8e683c2f5
+      internalID: 94132003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_3
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 349
+        width: 336
+        height: 534
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbd5738e88cefd742a9ffd663eabac8a
+      internalID: -448651814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_4
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 409
+        width: 336
+        height: 534
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d68672abcd9a4243bcc60b3f88a9029
+      internalID: -1020598565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_5
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 304
+        width: 336
+        height: 536
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21fb3dd5db9d16445b57290c9b0470c0
+      internalID: -1999780481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_6
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 231
+        width: 336
+        height: 534
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9bbaa22f6e20340b225bd5a71f48f4
+      internalID: 1358961156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Salto_7
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 231
+        width: 336
+        height: 534
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d16c6d80c1c19414189da3f99c41ebff
+      internalID: -877136663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3ed75d77e536ea6478e2418f2274db0a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":336.0,"y":1152.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Salto_0: -271047670
+      Salto_1: -1885065558
+      Salto_2: 94132003
+      Salto_3: -448651814
+      Salto_4: -1020598565
+      Salto_5: -1999780481
+      Salto_6: 1358961156
+      Salto_7: -877136663
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

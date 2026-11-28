@@ -1,0 +1,276 @@
+fileFormatVersion: 2
+guid: a5f2e5c4363a43844b424f0b91d46faf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1314723051865147133
+    second: fantasma_celda_mascaras_expresivas_0
+  - first:
+      213: -3711497927483382934
+    second: fantasma_celda_mascaras_expresivas_1
+  - first:
+      213: 6243975496336441417
+    second: fantasma_celda_mascaras_expresivas_2
+  - first:
+      213: -3760691665674812784
+    second: fantasma_celda_mascaras_expresivas_3
+  - first:
+      213: 2290548375045133405
+    second: fantasma_celda_mascaras_expresivas_4
+  - first:
+      213: 8159110313854742039
+    second: fantasma_celda_mascaras_expresivas_5
+  - first:
+      213: 1777575102715467147
+    second: fantasma_celda_mascaras_expresivas_6
+  - first:
+      213: 3153527876528071720
+    second: fantasma_celda_mascaras_expresivas_7
+  - first:
+      213: 228441986080679522
+    second: fantasma_celda_mascaras_expresivas_8
+  - first:
+      213: -7562744346444432256
+    second: fantasma_celda_mascaras_expresivas_9
+  - first:
+      213: 2243158168715975058
+    second: fantasma_celda_mascaras_expresivas_10
+  - first:
+      213: -6925962761661721800
+    second: fantasma_celda_mascaras_expresivas_11
+  - first:
+      213: -3859366688310740053
+    second: fantasma_celda_mascaras_expresivas_12
+  - first:
+      213: 2516400034607547898
+    second: fantasma_celda_mascaras_expresivas_13
+  - first:
+      213: -452097305904737702
+    second: fantasma_celda_mascaras_expresivas_14
+  - first:
+      213: -2072467668260962705
+    second: fantasma_celda_mascaras_expresivas_15
+  - first:
+      213: -3832996145112015998
+    second: fantasma_celda_mascaras_expresivas_16
+  - first:
+      213: 6504990620492878226
+    second: fantasma_celda_mascaras_expresivas_17
+  - first:
+      213: 1238697390492999270
+    second: fantasma_celda_mascaras_expresivas_18
+  - first:
+      213: -3132631531493079087
+    second: fantasma_celda_mascaras_expresivas_19
+  - first:
+      213: -3350619435080225335
+    second: fantasma_celda_mascaras_expresivas_20
+  - first:
+      213: 1516800720072658831
+    second: fantasma_celda_mascaras_expresivas_21
+  - first:
+      213: 8377207372316363098
+    second: fantasma_celda_mascaras_expresivas_22
+  - first:
+      213: 5334197469845947135
+    second: fantasma_celda_mascaras_expresivas_23
+  - first:
+      213: -8089924175790944084
+    second: fantasma_celda_mascaras_expresivas_24
+  - first:
+      213: 6605517522993725526
+    second: fantasma_celda_mascaras_expresivas_25
+  - first:
+      213: -2119478219842774242
+    second: fantasma_celda_mascaras_expresivas_26
+  - first:
+      213: 1008033456404675673
+    second: fantasma_celda_mascaras_expresivas_27
+  - first:
+      213: 7626179651583492946
+    second: fantasma_celda_mascaras_expresivas_28
+  - first:
+      213: 6719249371753564835
+    second: fantasma_celda_mascaras_expresivas_29
+  - first:
+      213: -3133381747649787251
+    second: fantasma_celda_mascaras_expresivas_30
+  - first:
+      213: 3746556221133081606
+    second: fantasma_celda_mascaras_expresivas_31
+  - first:
+      213: -6510514794544137397
+    second: fantasma_celda_mascaras_expresivas_32
+  - first:
+      213: 7969419861808300815
+    second: fantasma_celda_mascaras_expresivas_33
+  - first:
+      213: 4488753235898314950
+    second: fantasma_celda_mascaras_expresivas_34
+  - first:
+      213: -1283129273388408750
+    second: fantasma_celda_mascaras_expresivas_35
+  - first:
+      213: 934324206244855473
+    second: fantasma_celda_mascaras_expresivas_36
+  - first:
+      213: 349937134867903138
+    second: fantasma_celda_mascaras_expresivas_37
+  - first:
+      213: -4674848708096061027
+    second: fantasma_celda_mascaras_expresivas_38
+  - first:
+      213: 2640183130690531343
+    second: fantasma_celda_mascaras_expresivas_39
+  - first:
+      213: 4923176101191964388
+    second: fantasma_celda_mascaras_expresivas_40
+  - first:
+      213: 4218528442783931999
+    second: fantasma_celda_mascaras_expresivas_41
+  - first:
+      213: -5123994163707284283
+    second: fantasma_celda_mascaras_expresivas_42
+  - first:
+      213: 4238645996099154757
+    second: fantasma_celda_mascaras_expresivas_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fantasma_celda_mascaras_expresivas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2560
+        height: 1440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6807466a5de3210800000000000000
+      internalID: 1314723051865147133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0aae4a3ad38b6ea458e1c946bd55da8f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2560.0,"y":1440.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      fantasma_celda_mascaras_expresivas_0: 1314723051865147133
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

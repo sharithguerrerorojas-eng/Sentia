@@ -1,0 +1,261 @@
+fileFormatVersion: 2
+guid: 5ea7df81cf0c68548be5e440619ff71f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9121779668301482324
+    second: muneco_liberado_de_cristales_0
+  - first:
+      213: 7770315528228146931
+    second: muneco_liberado_de_cristales_1
+  - first:
+      213: -2532361312956414898
+    second: muneco_liberado_de_cristales_2
+  - first:
+      213: -4005472411506681869
+    second: muneco_liberado_de_cristales_3
+  - first:
+      213: -41063048969264692
+    second: muneco_liberado_de_cristales_4
+  - first:
+      213: -236853964247975460
+    second: muneco_liberado_de_cristales_5
+  - first:
+      213: 3244687784491695593
+    second: muneco_liberado_de_cristales_6
+  - first:
+      213: -6004911572793175231
+    second: muneco_liberado_de_cristales_7
+  - first:
+      213: 1749775861812867315
+    second: muneco_liberado_de_cristales_8
+  - first:
+      213: 7459057493499736289
+    second: muneco_liberado_de_cristales_9
+  - first:
+      213: -6560971951394112562
+    second: muneco_liberado_de_cristales_10
+  - first:
+      213: -7221690476970685513
+    second: muneco_liberado_de_cristales_11
+  - first:
+      213: 5048970612322199035
+    second: muneco_liberado_de_cristales_12
+  - first:
+      213: 456628712570239172
+    second: muneco_liberado_de_cristales_13
+  - first:
+      213: -5407772129265005050
+    second: muneco_liberado_de_cristales_14
+  - first:
+      213: 5586187901718720112
+    second: muneco_liberado_de_cristales_15
+  - first:
+      213: -4459288392932362393
+    second: muneco_liberado_de_cristales_16
+  - first:
+      213: 7677154534740043250
+    second: muneco_liberado_de_cristales_17
+  - first:
+      213: -1777999913383336266
+    second: muneco_liberado_de_cristales_18
+  - first:
+      213: 1334003830635443468
+    second: muneco_liberado_de_cristales_19
+  - first:
+      213: 5212794764058146481
+    second: muneco_liberado_de_cristales_20
+  - first:
+      213: 5766948131107490509
+    second: muneco_liberado_de_cristales_21
+  - first:
+      213: -3277175973411592161
+    second: muneco_liberado_de_cristales_22
+  - first:
+      213: -7232437390377427603
+    second: muneco_liberado_de_cristales_23
+  - first:
+      213: 3164286021021677219
+    second: muneco_liberado_de_cristales_24
+  - first:
+      213: -8121584122899575843
+    second: muneco_liberado_de_cristales_25
+  - first:
+      213: -1330722675627211303
+    second: muneco_liberado_de_cristales_26
+  - first:
+      213: 7332921780447806940
+    second: muneco_liberado_de_cristales_27
+  - first:
+      213: -3354215039947850608
+    second: muneco_liberado_de_cristales_28
+  - first:
+      213: 536989538204849437
+    second: muneco_liberado_de_cristales_29
+  - first:
+      213: 2616528292318534279
+    second: muneco_liberado_de_cristales_30
+  - first:
+      213: 8108917567195768243
+    second: muneco_liberado_de_cristales_31
+  - first:
+      213: -5094217697291469446
+    second: muneco_liberado_de_cristales_32
+  - first:
+      213: -8398321206531285940
+    second: muneco_liberado_de_cristales_33
+  - first:
+      213: 8390304173522673169
+    second: muneco_liberado_de_cristales_34
+  - first:
+      213: 1549174028286041202
+    second: muneco_liberado_de_cristales_35
+  - first:
+      213: -7465743640240193882
+    second: muneco_liberado_de_cristales_36
+  - first:
+      213: 4551144749054773363
+    second: muneco_liberado_de_cristales_37
+  - first:
+      213: -2109606829417907504
+    second: muneco_liberado_de_cristales_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: muneco_liberado_de_cristales_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1920
+        height: 1920
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4598d707742179e70800000000000000
+      internalID: 9121779668301482324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 550293b4d2b230943a76a3b2ac22e601
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1920.0,"y":1920.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      muneco_liberado_de_cristales_0: 9121779668301482324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
